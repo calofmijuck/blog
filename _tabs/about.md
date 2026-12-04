@@ -8,6 +8,7 @@ order: 0
 
 - Last updated: 2026-12-04
 - Email: [sungchan@gatech.edu](mailto:sungchan@gatech.edu)
+- Office: Klaus Advanced Computing Building 2337
 
 **Research Interests**: computer architecture, hardware-software co-design, cryptography, formal verification
 
