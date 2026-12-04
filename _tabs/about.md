@@ -11,19 +11,20 @@ order: 0
 
 **Research Interests**: computer architecture, hardware-software co-design, cryptography, formal verification
 
-I am a first-year Ph.D. student at Georgia Tech, co-advised by Prof. Hyesoon Kim and Dr. Jeffrey Young. I am particularly interested in CPU microarchitecture and emerging architectures for improving the general performance of programs. I am currently studying SmartNICs to optimize the communication overhead in heterogeneous architectures.
+I am a first-year Ph.D. student at Georgia Tech, co-advised by [Prof. Hyesoon Kim](https://hyesoon.github.io/) and [Dr. Jeffrey Young](https://jyoung3131.github.io/). I am particularly interested in CPU microarchitecture and emerging architectures for improving the general performance of programs. I am currently studying SmartNICs to optimize the communication overhead in heterogeneous architectures.
 
 ## Education
 
 **Georgia Institute of Technology** (Aug. 2026 - Present)
 
 - Ph.D. Student in Computer Science at [High Performance Architecture Lab](https://sites.gatech.edu/hparch/)
-- Co-advised by Prof. Hyesoon Kim and Dr. Jeffrey Young
+- Co-advised by [Prof. Hyesoon Kim](https://hyesoon.github.io/) and [Dr. Jeffrey Young](https://jyoung3131.github.io/)
 
 **Seoul National University** (Sept. 2024 - Aug. 2026)
 
-- M.S. Candidate in Computer Science and Engineering at [Architecture and Code Optimization Lab](https://arc.snu.ac.kr)
-- **Advisor**: Professor Jae W. Lee
+- M.S. in Computer Science and Engineering at [Architecture and Code Optimization Lab](https://arc.snu.ac.kr)
+- **Advisor**: [Prof. Jae W. Lee](https://iamjaelee.github.io/www/)
+- **Thesis**: Software Defined Manycores via Hardware-Managed Preemptive Coroutine Scheduling
 
 **Seoul National University** (Mar. 2017 - Feb. 2024)
 
