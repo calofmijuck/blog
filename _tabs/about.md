@@ -6,7 +6,7 @@ order: 0
 
 # Sungchan Yi
 
-- Last updated: 2026-12-04
+- Last updated: 2026-12-14
 - Email: [sungchan@gatech.edu](mailto:sungchan@gatech.edu)
 - Office: Klaus Advanced Computing Building 2337
 
@@ -25,7 +25,7 @@ I am a first-year Ph.D. student at Georgia Tech, co-advised by [Prof. Hyesoon Ki
 
 - M.S. in Computer Science and Engineering at [Architecture and Code Optimization Lab](https://arc.snu.ac.kr)
 - **Advisor**: [Prof. Jae W. Lee](https://iamjaelee.github.io/www/)
-- **Thesis**: Software Defined Manycores via Hardware-Managed Preemptive Coroutine Scheduling
+- **Thesis**: [Software Defined Manycores via Hardware-Managed Preemptive Coroutine Scheduling](https://zxcvber.com/files/ms-thesis.pdf)
 
 **Seoul National University** (Mar. 2017 - Feb. 2024)
 
@@ -35,7 +35,7 @@ I am a first-year Ph.D. student at Georgia Tech, co-advised by [Prof. Hyesoon Ki
 
 [**High Performance Architecture Lab**](https://sites.gatech.edu/hparch/), *Ph.D. Student* (Aug. 2026 - Present)
 
-- Graduate Research Assistant
+- Graduate Research Assistant; working on heterogeneous architectures
 
 [**Architecture and Code Optimization Lab**](https://arc.snu.ac.kr), *M.S. Candidate* (Mar. 2024 - Aug. 2026)
 
@@ -89,6 +89,10 @@ I am a first-year Ph.D. student at Georgia Tech, co-advised by [Prof. Hyesoon Ki
 - Full tuition and fees for 2 years of undergraduate studies
 
 ## Extracurricular Activities
+
+**Georgia Tech Korean Student Association** (Aug. 2026 - Present)
+
+- Web administrator of gtksa.net
 
 **Web Administrator of Architecture and Code Optimization Lab**
 
