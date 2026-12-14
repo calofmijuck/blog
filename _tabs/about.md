@@ -92,7 +92,7 @@ I am a first-year Ph.D. student at Georgia Tech, co-advised by [Prof. Hyesoon Ki
 
 **Georgia Tech Korean Student Association** (Aug. 2026 - Present)
 
-- Web administrator of gtksa.net
+- Server administrator of gtksa.net
 
 **Web Administrator of Architecture and Code Optimization Lab**
 
