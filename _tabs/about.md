@@ -25,7 +25,7 @@ I am a first-year Ph.D. student at Georgia Tech, co-advised by [Prof. Hyesoon Ki
 
 - M.S. in Computer Science and Engineering at [Architecture and Code Optimization Lab](https://arc.snu.ac.kr)
 - **Advisor**: [Prof. Jae W. Lee](https://iamjaelee.github.io/www/)
-- **Thesis**: [Software Defined Manycores via Hardware-Managed Preemptive Coroutine Scheduling](https://zxcvber.com/files/ms-thesis.pdf)
+- **Thesis**: [Software Defined Manycores via Hardware-Managed Preemptive Coroutine Scheduling](https://zxcvber.com/files/ms-thesis.pdf) ([Slides](https://zxcvber.com/files/ms-presentation.pdf))
 
 **Seoul National University** (Mar. 2017 - Feb. 2024)
 
